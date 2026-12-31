@@ -1,7 +1,7 @@
 #define _CRT_SECURE_NO_WARNINGS
 
 /*
-      The assembler code
+      The simulator code
 */
 
 #include <stdio.h>
@@ -446,6 +446,7 @@ char* intToBinary8(int n) {                           // func that convert decim
         output[7 - i] = ((n >> i) & 1) + '0';
     }
     output[8] = '\0';
+    return output;
 }
 
 void printCycles(char* sycles_file) {                // print on cycles file:
