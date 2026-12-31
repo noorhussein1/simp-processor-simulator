@@ -436,7 +436,7 @@ void fillMem(linesQueue* head, char mem[4096][9]) {              // func that fi
                 strcpy(mem[temp->address], memline);                                                   // we put the line in its addres
                 sprintf(mem[temp->address + 1], "%08X", (unsigned int)strtol(temp->imm, NULL, 0));     // and we put the imm in the next line
                 if (temp->address + 1 > mem_final_size) {                                              //
-                    mem_final_size = temp->address;                                                    // update the size
+                    mem_final_size = temp->address + 1;                                                    // update the size
                 }                                                                                      //
             }                                                                                          //
         }                                                                                              //
